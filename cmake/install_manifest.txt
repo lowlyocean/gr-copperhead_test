@@ -1,0 +1,9 @@
+/usr/local/lib/cmake/copperhead_test/copperhead_testConfig.cmake
+/usr/local/include/copperhead_test/api.h
+/usr/local/lib/python2.7/dist-packages/copperhead_test/__init__.py
+/usr/local/lib/python2.7/dist-packages/copperhead_test/apxy.py
+/usr/local/lib/python2.7/dist-packages/copperhead_test/__init__.pyc
+/usr/local/lib/python2.7/dist-packages/copperhead_test/apxy.pyc
+/usr/local/lib/python2.7/dist-packages/copperhead_test/__init__.pyo
+/usr/local/lib/python2.7/dist-packages/copperhead_test/apxy.pyo
+/usr/local/share/gnuradio/grc/blocks/copperhead_test_apxy.xml

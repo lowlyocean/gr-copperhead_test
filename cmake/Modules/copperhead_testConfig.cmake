@@ -1,0 +1,30 @@
+INCLUDE(FindPkgConfig)
+PKG_CHECK_MODULES(PC_COPPERHEAD_TEST copperhead_test)
+
+FIND_PATH(
+    COPPERHEAD_TEST_INCLUDE_DIRS
+    NAMES copperhead_test/api.h
+    HINTS $ENV{COPPERHEAD_TEST_DIR}/include
+        ${PC_COPPERHEAD_TEST_INCLUDEDIR}
+    PATHS ${CMAKE_INSTALL_PREFIX}/include
+          /usr/local/include
+          /usr/include
+)
+
+FIND_LIBRARY(
+    COPPERHEAD_TEST_LIBRARIES
+    NAMES gnuradio-copperhead_test
+    HINTS $ENV{COPPERHEAD_TEST_DIR}/lib
+        ${PC_COPPERHEAD_TEST_LIBDIR}
+    PATHS ${CMAKE_INSTALL_PREFIX}/lib
+          ${CMAKE_INSTALL_PREFIX}/lib64
+          /usr/local/lib
+          /usr/local/lib64
+          /usr/lib
+          /usr/lib64
+)
+
+INCLUDE(FindPackageHandleStandardArgs)
+FIND_PACKAGE_HANDLE_STANDARD_ARGS(COPPERHEAD_TEST DEFAULT_MSG COPPERHEAD_TEST_LIBRARIES COPPERHEAD_TEST_INCLUDE_DIRS)
+MARK_AS_ADVANCED(COPPERHEAD_TEST_LIBRARIES COPPERHEAD_TEST_INCLUDE_DIRS)
+

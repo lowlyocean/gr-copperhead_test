@@ -1,0 +1,3 @@
+/home/daniel/workspace/grc_modules/gr-copperhead_test/cmake/apps/CMakeFiles/pygen_apps_9a6dd.dir
+/home/daniel/workspace/grc_modules/gr-copperhead_test/cmake/python/CMakeFiles/pygen_python_52de3.dir
+/home/daniel/workspace/grc_modules/gr-copperhead_test/cmake/CMakeFiles/uninstall.dir

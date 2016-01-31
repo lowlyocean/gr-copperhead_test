@@ -1,0 +1,9 @@
+Instructions (Linux):
+1. Download and install CUDA development packages
+2. Download and install Copperhead: Data Parallel Python (https://github.com/bryancatanzaro/copperhead)
+3. Make a "build" directory and change into it: mkdir build; cd build
+4. Run "cmake .." followed by "make" and "sudo make install"... resolve any errors. This assumes you have GNU Radio and all development packages installed
+5. Open one of the GNU Radio Companion flow graphs (*.grc) in the examples folder... click the icon that reads "Generate the flow graph" and close GNU Radio Companion
+6. Reopen GNU Radio Companion and click the icon to "Execute the flow graph"
+
+Note that the first execution may prompt a CUDA kernel compilation. Subsequent runs should not do this
